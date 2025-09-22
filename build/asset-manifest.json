@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/hotel-booking/static/css/main.a0ebda26.css",
+    "main.js": "/hotel-booking/static/js/main.35d2c7f6.js",
+    "index.html": "/hotel-booking/index.html",
+    "main.a0ebda26.css.map": "/hotel-booking/static/css/main.a0ebda26.css.map",
+    "main.35d2c7f6.js.map": "/hotel-booking/static/js/main.35d2c7f6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a0ebda26.css",
+    "static/js/main.35d2c7f6.js"
+  ]
+}
